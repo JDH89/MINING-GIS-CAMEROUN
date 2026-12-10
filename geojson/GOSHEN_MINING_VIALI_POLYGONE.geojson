@@ -1,0 +1,65 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "nom": "Perimetre Goshen Mining - reconstitution selon plan fourni",
+        "nature": "Demande d'autorisation d'exploitation artisanale semi-mecanisee",
+        "datum": "WGS84",
+        "type_element": "limite_perimetre",
+        "ordre_sommets_propose": [
+          "A1",
+          "A4",
+          "A7",
+          "A8",
+          "A9",
+          "A3",
+          "A2"
+        ],
+        "superficie_ha_geodesique_provisoire": 20.8661,
+        "perimetre_m_geodesique_provisoire": 1963.72,
+        "reserve": "Ordre reconstitue d'apres le plan image fourni; a confirmer avec le plan officiel et le PV de bornage."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              13.6495,
+              4.943197
+            ],
+            [
+              13.651983,
+              4.942447
+            ],
+            [
+              13.655006,
+              4.941367
+            ],
+            [
+              13.654581,
+              4.940233
+            ],
+            [
+              13.653989,
+              4.938642
+            ],
+            [
+              13.648303,
+              4.940478
+            ],
+            [
+              13.649322,
+              4.942036
+            ],
+            [
+              13.6495,
+              4.943197
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}
