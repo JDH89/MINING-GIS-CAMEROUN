@@ -1,0 +1,25 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "nom": "ZONE_TEST",
+        "type": "TEST",
+        "superficie_ha": 1.23
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [13.68, 4.58],
+            [13.69, 4.58],
+            [13.69, 4.59],
+            [13.68, 4.59],
+            [13.68, 4.58]
+          ]
+        ]
+      }
+    }
+  ]
+}
