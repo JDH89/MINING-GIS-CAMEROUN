@@ -1,0 +1,35 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "point": "A5",
+        "type_element": "point_interieur",
+        "description": "Point interieur indique sur le plan; ne constitue pas un sommet du contour."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.654289,
+          4.941261
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point": "A6",
+        "type_element": "point_interieur",
+        "description": "Point interieur indique sur le plan; ne constitue pas un sommet du contour."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.653686,
+          4.940736
+        ]
+      }
+    }
+  ]
+}
