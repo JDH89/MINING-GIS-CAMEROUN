@@ -1,0 +1,26 @@
+{
+  "type": "FeatureCollection",
+  "name": "MBE_SALI_PERIMETRE_WGS84",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "MBE-SALI",
+        "feature_type": "perimetre_minier",
+        "source_document": "Coordonnee_Sali_Mbe_24_11_26",
+        "declared_area_ha": 9.0,
+        "calculated_area_ha": 8.9666,
+        "calculated_perimeter_m": 1214.71,
+        "crs": "WGS84",
+        "crs_epsg": 4326,
+        "vertex_order": "A1-A2-A3-A4-A1",
+        "vertex_order_status": "confirmed_by_user",
+        "area_method": "Calcul géodésique sur l’ellipsoïde WGS84 (pyproj.Geod)"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[13.60611,7.89362],[13.60818,7.89314],[13.60815,7.89027],[13.60552,7.89030],[13.60611,7.89362]]]
+      }
+    }
+  ]
+}
