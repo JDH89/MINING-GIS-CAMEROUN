@@ -1,0 +1,10 @@
+{
+  "type": "FeatureCollection",
+  "name": "MBE_SALI_POINTS_WGS84",
+  "features": [
+    {"type":"Feature","properties":{"point_id":"A1","feature_type":"sommet_perimetre","source_document":"Coordonnee_Sali_Mbe_24_11_26","crs":"WGS84","crs_epsg":4326},"geometry":{"type":"Point","coordinates":[13.60611,7.89362]}},
+    {"type":"Feature","properties":{"point_id":"A2","feature_type":"sommet_perimetre","source_document":"Coordonnee_Sali_Mbe_24_11_26","crs":"WGS84","crs_epsg":4326},"geometry":{"type":"Point","coordinates":[13.60818,7.89314]}},
+    {"type":"Feature","properties":{"point_id":"A3","feature_type":"sommet_perimetre","source_document":"Coordonnee_Sali_Mbe_24_11_26","crs":"WGS84","crs_epsg":4326},"geometry":{"type":"Point","coordinates":[13.60815,7.89027]}},
+    {"type":"Feature","properties":{"point_id":"A4","feature_type":"sommet_perimetre","source_document":"Coordonnee_Sali_Mbe_24_11_26","crs":"WGS84","crs_epsg":4326},"geometry":{"type":"Point","coordinates":[13.60552,7.89030]}}
+  ]
+}
