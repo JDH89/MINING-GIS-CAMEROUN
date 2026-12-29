@@ -1,0 +1,28 @@
+{
+  "type": "FeatureCollection",
+  "name": "PHOENIX_POINTS_INTERIEURS_WGS84",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "A5",
+        "geometry_role": "point_interieur",
+        "source_datum": "WGS84",
+        "source_epsg": "EPSG:4326",
+        "inside_polygon": true
+      },
+      "geometry": {"type": "Point", "coordinates": [13.654289, 4.941261]}
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "point_id": "A6",
+        "geometry_role": "point_interieur",
+        "source_datum": "WGS84",
+        "source_epsg": "EPSG:4326",
+        "inside_polygon": true
+      },
+      "geometry": {"type": "Point", "coordinates": [13.653686, 4.940736]}
+    }
+  ]
+}
